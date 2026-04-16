@@ -4,3 +4,4 @@ thinking and creating with code
 
 You now have an empty chapter1.txt file in your folder. Open it using your favorite text editor. Add a few lines of text to your file, save it and go back to your terminal within the mybook folder.
 
+Re-open the text file in your text editor and change the text your wrote. Save the file, go back to the terminal within your mybook folder and ask for git status again:
