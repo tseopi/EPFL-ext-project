@@ -1,0 +1,6 @@
+using git to track our text file changes
+following this course by epfl extended school
+thinking and creating with code
+
+You now have an empty chapter1.txt file in your folder. Open it using your favorite text editor. Add a few lines of text to your file, save it and go back to your terminal within the mybook folder.
+
